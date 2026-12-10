@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archive · SUMMERaware</title>
+<meta name="description" content="Nine artworks from the SUMMERaware archive.">
+<link rel="canonical" href="https://theapparel.github.io/summeraware-brand/archive/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SUMMERaware">
+<meta property="og:title" content="Archive · SUMMERaware">
+<meta property="og:description" content="Nine artworks from the SUMMERaware archive.">
+<meta property="og:url" content="https://theapparel.github.io/summeraware-brand/archive/">
+<meta property="og:image" content="https://theapparel.github.io/summeraware-brand/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon.png"><link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500&family=Poppins:wght@700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../"><img src="../img/logo-nav.png" width="900" height="152" alt="SUMMERaware home"></a>
+  <nav aria-label="Pages">
+    <a href="../">Who we are</a>
+    <a href="../collection/">Collection</a>
+    <a href="../contact/">Contact</a>
+    <a href="../archive/" aria-current="page">Archive</a>
+  </nav>
+</header>
+<main>
+<section class="arc">
+  <h1>Archive</h1>
+  <div class="tiles" id="tiles">
+    <button type="button"><img src="../img/archive-1-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over an orange sky and black mountain ridge"></button>
+    <button type="button"><img src="../img/archive-2-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over deep blue sea with white sparkle"></button>
+    <button type="button"><img src="../img/archive-3-s.webp" width="720" height="900" loading="lazy" alt="Another degree. A different ocean."></button>
+    <button type="button"><img src="../img/archive-4-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over dark water with a golden trail of sunlight"></button>
+    <button type="button"><img src="../img/archive-5-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over a white sand beach and turquoise water"></button>
+    <button type="button"><img src="../img/archive-6-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over a wave at sunset with a low sun"></button>
+    <button type="button"><img src="../img/archive-7-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over patterned sand with a palm shadow"></button>
+    <button type="button"><img src="../img/archive-8-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over sea fan coral with a setting sun"></button>
+    <button type="button"><img src="../img/archive-9-s.webp" width="720" height="900" loading="lazy" alt="Make summer better, not hotter. Boats on an orange sea at sunset"></button>
+  </div>
+</section>
+<dialog id="view" closedby="any" aria-label="Archive image">
+  <img id="big" width="1440" height="1800" alt="">
+  <div><output id="n"></output><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button><button type="button" id="shut">Close</button></div>
+</dialog>
+</main>
+<footer class="foot">
+  <picture><source media="(max-width:600px)" srcset="../img/gold-960.webp"><img src="../img/gold-1800.webp" width="1800" height="1300" loading="lazy" alt=""></picture>
+  <div>
+    <img src="../img/logo-line.png" width="1108" height="188" loading="lazy" alt="SUMMERaware">
+    <p><a href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener">LINE</a><a href="https://instagram.com/summeraware" target="_blank" rel="noopener">Instagram</a><a href="https://fb.com/summeraware" target="_blank" rel="noopener">Facebook</a><a href="mailto:summeraware.originals@gmail.com">E-mail</a></p>
+  </div>
+</footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const tiles=[...$('tiles').children],view=$('view');let at=0;
+const show=i=>{at=(i+tiles.length)%tiles.length;const t=tiles[at].firstElementChild;$('big').src=`../img/archive-${at+1}.webp`;$('big').alt=t.alt;$('n').textContent=`${at+1} / ${tiles.length}`};
+tiles.forEach((t,i)=>t.addEventListener('click',()=>{show(i);view.showModal()}));
+$('prev').addEventListener('click',()=>show(at-1));
+$('next').addEventListener('click',()=>show(at+1));
+$('shut').addEventListener('click',()=>view.close());
+view.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
+view.addEventListener('close',()=>tiles[at].focus({preventScroll:true}));
+if(!('closedBy' in HTMLDialogElement.prototype))view.addEventListener('click',e=>{
+  if(e.target!==view)return;const r=view.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)view.close();
+});
+}
+</script>
+</body>
+</html>

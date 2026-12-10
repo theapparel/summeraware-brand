@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us · SUMMERaware</title>
+<meta name="description" content="Contact SUMMERaware on LINE, Instagram, Facebook or e-mail.">
+<link rel="canonical" href="https://theapparel.github.io/summeraware-brand/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SUMMERaware">
+<meta property="og:title" content="Contact Us · SUMMERaware">
+<meta property="og:description" content="Contact SUMMERaware on LINE, Instagram, Facebook or e-mail.">
+<meta property="og:url" content="https://theapparel.github.io/summeraware-brand/contact/">
+<meta property="og:image" content="https://theapparel.github.io/summeraware-brand/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon.png"><link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500&family=Poppins:wght@700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../"><img src="../img/logo-nav.png" width="900" height="152" alt="SUMMERaware home"></a>
+  <nav aria-label="Pages">
+    <a href="../">Who we are</a>
+    <a href="../collection/">Collection</a>
+    <a href="../contact/" aria-current="page">Contact</a>
+    <a href="../archive/">Archive</a>
+  </nav>
+</header>
+<main>
+<section class="con">
+  <header>
+    <img src="../img/logo-color.png" width="900" height="491" alt="SUMMERaware">
+    <h1>Contact Us</h1>
+    <p lang="th">ติดต่อเราได้ทุกช่องทางด้านล่าง</p>
+  </header>
+  <div class="social">
+    <a class="qr" href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener">
+      <img src="../img/line-qr.svg" width="240" height="240" alt="QR code that adds SUMMERaware on LINE">
+      <b>LINE @summeraware</b><small lang="th">สแกนหรือแตะเพื่อเพิ่มเพื่อน</small>
+    </a>
+    <ul class="chan">
+      <li><span>LINE</span><a href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener">lin.ee/OBU2BWb</a></li>
+      <li><span>Instagram</span><a href="https://instagram.com/summeraware" target="_blank" rel="noopener">instagram.com/summeraware</a></li>
+      <li><span>Facebook</span><a href="https://fb.com/summeraware" target="_blank" rel="noopener">fb.com/summeraware</a></li>
+      <li><span>E-mail</span><a href="mailto:summeraware.originals@gmail.com">summeraware.originals@gmail.com</a><button type="button" id="copy" aria-live="polite">Copy</button></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <picture><source media="(max-width:600px)" srcset="../img/gold-960.webp"><img src="../img/gold-1800.webp" width="1800" height="1300" loading="lazy" alt=""></picture>
+  <div>
+    <img src="../img/logo-line.png" width="1108" height="188" loading="lazy" alt="SUMMERaware">
+    <p>MAKE SUMMER BETTER, NOT HOTTER.</p>
+  </div>
+</footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+$('copy').addEventListener('click',async e=>{const b=e.currentTarget;
+  try{await navigator.clipboard.writeText('summeraware.originals@gmail.com');b.textContent='Copied';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1800)}
+  catch{const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r)}});
+}
+</script>
+</body>
+</html>

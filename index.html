@@ -7,8 +7,9 @@
 <meta name="description" content="SUMMERaware is a swimwear and summer lifestyle brand born in Thailand. Made for summer. Inspired by the ocean.">
 <link rel="canonical" href="https://theapparel.github.io/summeraware-brand/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="SUMMERaware">
 <meta property="og:title" content="SUMMERaware">
-<meta property="og:description" content="Made for summer. Inspired by the ocean.">
+<meta property="og:description" content="SUMMERaware is a swimwear and summer lifestyle brand born in Thailand. Made for summer. Inspired by the ocean.">
 <meta property="og:url" content="https://theapparel.github.io/summeraware-brand/">
 <meta property="og:image" content="https://theapparel.github.io/summeraware-brand/img/share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -17,80 +18,27 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500&family=Poppins:wght@700&display=swap">
-<style>
-/* VOICE occasion: calm, sunlit, confident
-   IDEA the brand book on white-sand paper, with the brand's own artworks opened out to full width
-   PICTURE the photographs themselves, edge to edge
-   COLOUR White Sand ground, Deep Ocean text, Sun Baked headlines
-   TYPE Outfit + Noto Sans Thai; Poppins Bold only for the +0.1°C lockup, as in the artwork
-   LAYOUT full-bleed photo bands alternating with sand; phone stacks title, picture, text */
-:root{color-scheme:light;--sand:#F7F6F0;--sun:#F15E1F;--ink:#1B4A65;--soft:#4F7188;--rule:#DCD8CC;--card:#EFEDE4;--white:#fff;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--pad:max(5vw,20px)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:60px}
-body{margin:0;background:var(--sand);color:var(--ink);font:300 18px/1.65 Outfit,"Noto Sans Thai","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-img{display:block;max-width:100%}
-h1,h2,p{margin:0}
-h1,h2{font-weight:500;line-height:1.12;text-wrap:balance}
-h2{font-size:clamp(34px,4.4vw,52px);color:var(--sun)}
-strong{display:block;font-weight:500;text-wrap:balance}
-a{color:inherit;text-underline-offset:.25em}
-section:focus{outline:0}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.cta{display:inline-flex;align-items:center;min-height:56px;padding:12px 28px;background:var(--sun);color:var(--white);border-radius:4px;font-size:19px;font-weight:600;line-height:1.25;text-decoration:none;transition:background .2s,color .2s}
-.cta:hover{background:var(--white);color:var(--ink)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<style>
-.bar{position:fixed;z-index:5;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);height:60px;color:var(--white);transition:background .25s,color .25s}
-.bar .home{opacity:0;visibility:hidden;transition:opacity .25s}
-.bar .home img{height:26px;width:auto}
-.bar nav{display:flex;gap:4px;scroll-target-group:auto}
-.bar nav a{display:flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;font-size:16px;font-weight:400;text-decoration:none;white-space:nowrap}
-.bar nav a:hover{outline:2px solid currentColor;outline-offset:-2px}
-.bar.on{background:var(--sand);color:var(--ink);box-shadow:0 1px 0 var(--rule)}
-.bar.on .home{opacity:1;visibility:visible}
-.bar.on nav a:target-current{background:var(--card);outline:2px solid var(--sun);outline-offset:-2px}
-.bar.on nav a.here{background:var(--card);outline:2px solid var(--sun);outline-offset:-2px}
-@media(max-width:600px){.bar{padding:0 8px}.bar .home{display:none}.bar nav{width:100%;justify-content:space-between;gap:0}.bar nav a{font-size:15px;padding:8px 11px}}
-.hero{position:relative;height:100svh;min-height:560px;max-height:1200px;background:#1c0f05;color:var(--white);overflow:hidden}
-.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 24%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0006,#0000 18%,#0000 40%,#0005 70%,#0003)}
-.hero div{position:absolute;z-index:1;inset:auto var(--pad);top:43%;display:grid;justify-items:center;text-align:center}
-.hero div img{width:clamp(240px,27vw,400px);height:auto}
-.hero h1{margin-top:clamp(28px,5vh,52px);font-size:clamp(21px,2.3vw,32px);line-height:1.3;letter-spacing:.02em}
-@media(max-width:600px){.hero div{top:38%}}
-</style>
-<header class="bar" id="bar">
-  <a class="home" href="#top"><img src="img/logo-nav.png" width="900" height="152" alt="SUMMERaware"></a>
-  <nav aria-label="Sections">
-    <a href="#who-we-are">Who we are</a>
-    <a href="#collection">Collection</a>
-    <a href="#contact">Contact</a>
-    <a href="#archive">Archive</a>
+<header class="bar">
+  <a class="home" href="./"><img src="img/logo-nav.png" width="900" height="152" alt="SUMMERaware home"></a>
+  <nav aria-label="Pages">
+    <a href="./" aria-current="page">Who we are</a>
+    <a href="collection/">Collection</a>
+    <a href="contact/">Contact</a>
+    <a href="archive/">Archive</a>
   </nav>
 </header>
 <main>
-<div class="hero" id="top">
+<div class="hero">
   <picture><source media="(max-width:600px)" srcset="img/hero-960.webp"><img src="img/hero-1800.webp" width="1800" height="2250" fetchpriority="high" alt="Low sun over a breaking wave, orange light scattered across the water"></picture>
   <div>
     <img src="img/logo-sun.png" width="903" height="494" alt="SUMMERaware">
     <h1>MADE FOR SUMMER.<br>INSPIRED BY THE OCEAN.</h1>
   </div>
 </div>
-
-<style>
-.who{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
-.who>img{width:100%;height:100%;object-fit:cover;object-position:40% 40%}
-.who>div{padding:clamp(56px,8vw,128px) var(--pad) clamp(56px,8vw,128px) clamp(28px,6vw,104px);display:grid;gap:1.5em;align-content:center}
-.who h2{margin-bottom:.35em}
-.who p{max-width:34em;font-size:clamp(17px,1.35vw,20px)}
-.who strong{font-size:clamp(19px,1.7vw,24px);line-height:1.3}
-@media(max-width:700px){.who{grid-template-columns:minmax(0,1fr)}.who>img{aspect-ratio:5/4}.who>div{order:-1;padding:56px var(--pad)}}
-</style>
-<section class="who" id="who-we-are" tabindex="-1">
+<section class="who">
   <img src="img/beach-1200.webp" width="1200" height="1500" loading="lazy" alt="Turquoise water washing onto a white sand beach">
   <div>
     <h2>Who we are</h2>
@@ -99,133 +47,10 @@ section:focus{outline:0}
     <p>We find value in simplicity and possibility in curiosity. To us, living responsibly is not about enjoying less, but about being more thoughtful about how we enjoy what we have.</p>
     <p>Because the more we enjoy what nature gives us, the more reason we have to give something back.</p>
     <p><strong>MAKE SUMMER BETTER, NOT HOTTER.</strong></p>
-  </div>
-</section>
-
-<style>
-.col{background:#000;color:var(--white)}
-.col .ridge{width:100%;height:clamp(250px,50vw,1000px);object-fit:cover;object-position:30% 100%}
-.col h2{position:relative;color:var(--white);font-family:Poppins,Arial,sans-serif;font-weight:700;margin-top:-5vw;padding:0 var(--pad);font-size:clamp(50px,11vw,190px);line-height:1;letter-spacing:-.025em}
-.col h2 b{display:block;font-weight:700;font-size:1.76em;line-height:.98;margin-left:-.04em}
-.col .verse{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(28px,4vw,64px);padding:clamp(40px,5vw,80px) var(--pad) clamp(64px,8vw,128px);font-size:clamp(17px,1.35vw,20px)}
-.col .verse>div{display:grid;gap:1.4em;align-content:start}
-.col .verse strong{font-size:clamp(18px,1.45vw,21px);line-height:1.4}
-.col .cta{justify-self:start;margin-top:8px}
-.col .sea{width:100%;height:clamp(84px,11.6vw,230px);object-fit:cover;object-position:50% 0}
-@media(max-width:900px){.col .verse{grid-template-columns:repeat(2,minmax(0,1fr))}.col .verse>div:last-child{grid-column:1/-1}}
-@media(max-width:600px){.col .verse{grid-template-columns:minmax(0,1fr);gap:1.4em}}
-</style>
-<section class="col" id="collection" tabindex="-1">
-  <picture><source media="(max-width:600px)" srcset="img/ridge-960.webp"><img class="ridge" src="img/ridge-1800.webp" width="1800" height="900" loading="lazy" alt="Burning orange sky behind a black mountain ridge"></picture>
-  <h2><b>+0.1°C</b>UNBEARABLE</h2>
-  <div class="verse">
-    <div>
-      <p>Just a fraction of a degree.<br>The morning breeze feels warmer.<br>The ice melts faster.<br>Even the shade offers less relief.<br>We find ways to escape the heat, while the world we live in continues to warm.</p>
-    </div>
-    <div>
-      <p>The ocean bears it.<br>Warmer waters. Paler reefs.</p>
-      <p>Same beach. Less shoreline.<br>Same dive site. Less to see.<br>The way we live shapes the climate.<br>The climate, in turn, shapes our lives.</p>
-    </div>
-    <div>
-      <p><strong>SUMMER IS CHANGING. ARE WE?<br>MAKE SUMMER BETTER, NOT HOTTER.</strong></p>
-      <a class="cta" href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener">Ask us on LINE</a>
-    </div>
-  </div>
-  <picture><source media="(max-width:600px)" srcset="img/sea-960.webp"><img class="sea" src="img/sea-1800.webp" width="1800" height="210" loading="lazy" alt=""></picture>
-</section>
-
-<style>
-.con{max-width:1100px;margin:0 auto;padding:clamp(56px,7vw,104px) max(5vw,20px)}
-.con header{text-align:center;margin-bottom:clamp(28px,5vw,48px)}
-.con header img{width:clamp(180px,36vw,300px);height:auto;margin:0 auto 24px}
-.con header p{margin-top:10px;color:var(--soft)}
-.social{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px;align-items:center}
-.qr{display:block;text-align:center;text-decoration:none}
-.qr img{width:min(240px,62vw);height:auto;margin:0 auto 12px}
-.qr b{display:block;font-size:20px;font-weight:500}
-.qr small{font-size:16px;color:var(--soft)}
-.qr:hover b{color:#C2410C;text-decoration:underline}
-.chan{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.chan li{display:grid;grid-template-columns:100px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:14px 16px;background:var(--card);border-radius:6px}
-.chan span{font-size:16px;font-weight:400;color:var(--soft)}
-.chan a{display:flex;align-items:center;min-height:44px;font-size:19px;font-weight:500;text-decoration-thickness:1px;overflow-wrap:anywhere}
-.chan a:hover{color:#C2410C;text-decoration-thickness:2px}
-.chan button{min-height:44px;min-width:76px;padding:0 14px;border:1px solid var(--ink);border-radius:4px;background:var(--sand);color:var(--ink);font:500 16px Outfit,Arial,sans-serif;cursor:pointer}
-.chan button:hover{background:var(--ink);color:var(--white)}
-.chan button.ok{background:var(--ink);color:var(--white)}
-@media(max-width:760px){.social{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.chan li{grid-template-columns:minmax(0,1fr) auto}.chan a{grid-column:1/-1;grid-row:2;font-size:18px}.chan button{grid-row:1;grid-column:2}}
-</style>
-<section class="con" id="contact" tabindex="-1">
-  <header>
-    <img src="img/logo-color.png" width="900" height="491" loading="lazy" alt="SUMMERaware">
-    <h2>Contact Us</h2>
-    <p lang="th">ติดต่อเราได้ทุกช่องทางด้านล่าง</p>
-  </header>
-  <div class="social">
-    <a class="qr" href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener">
-      <img src="img/line-qr.svg" width="240" height="240" loading="lazy" alt="QR code that adds SUMMERaware on LINE">
-      <b>LINE @summeraware</b><small lang="th">สแกนหรือแตะเพื่อเพิ่มเพื่อน</small>
-    </a>
-    <ul class="chan">
-      <li><span>LINE</span><a href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener">lin.ee/OBU2BWb</a></li>
-      <li><span>Instagram</span><a href="https://instagram.com/summeraware" target="_blank" rel="noopener">instagram.com/summeraware</a></li>
-      <li><span>Facebook</span><a href="https://fb.com/summeraware" target="_blank" rel="noopener">fb.com/summeraware</a></li>
-      <li><span>E-mail</span><a href="mailto:summeraware.originals@gmail.com">summeraware.originals@gmail.com</a><button type="button" id="copy" aria-live="polite">Copy</button></li>
-    </ul>
-  </div>
-</section>
-
-<style>
-.arc{padding-top:clamp(40px,5vw,72px);border-top:1px solid var(--rule)}
-.arc h2{padding:0 var(--pad) clamp(24px,3vw,48px)}
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
-.tiles button{display:block;padding:0;border:0;background:#000;cursor:zoom-in;overflow:hidden;aspect-ratio:4/5}
-.tiles img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.tiles button:hover img{transform:scale(1.03)}
-.tiles button:focus-visible{outline-offset:-5px;outline-color:var(--white)}
-@media(max-width:600px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles button:last-child{grid-column:1/-1}}
-dialog{width:min(94vw,calc((100dvh - 110px)*.8));max-width:none;max-height:none;padding:0;border:0;background:#000;color:var(--white);overflow:hidden}
-dialog::backdrop{background:#000d}
-dialog img{width:100%;height:auto;aspect-ratio:4/5}
-dialog div{display:grid;grid-template-columns:1fr auto auto 1fr;align-items:center;gap:8px;height:60px;padding:0 8px}
-dialog output{font:500 15px var(--mono);font-variant-numeric:tabular-nums;padding-left:8px}
-dialog button{min-height:44px;padding:0 16px;border:0;background:none;color:var(--white);font:500 16px Outfit,Arial,sans-serif;cursor:pointer}
-dialog button:hover{text-decoration:underline;text-underline-offset:.3em}
-dialog button:last-child{justify-self:end}
-dialog :focus-visible{outline-offset:-3px}
-</style>
-<section class="arc" id="archive" tabindex="-1">
-  <h2>Archive</h2>
-  <div class="tiles" id="tiles">
-    <button type="button"><img src="img/archive-1-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over an orange sky and black mountain ridge"></button>
-    <button type="button"><img src="img/archive-2-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over deep blue sea with white sparkle"></button>
-    <button type="button"><img src="img/archive-3-s.webp" width="720" height="900" loading="lazy" alt="Another degree. A different ocean."></button>
-    <button type="button"><img src="img/archive-4-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over dark water with a golden trail of sunlight"></button>
-    <button type="button"><img src="img/archive-5-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over a white sand beach and turquoise water"></button>
-    <button type="button"><img src="img/archive-6-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over a wave at sunset with a low sun"></button>
-    <button type="button"><img src="img/archive-7-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over patterned sand with a palm shadow"></button>
-    <button type="button"><img src="img/archive-8-s.webp" width="720" height="900" loading="lazy" alt="SUMMERaware logo over sea fan coral with a setting sun"></button>
-    <button type="button"><img src="img/archive-9-s.webp" width="720" height="900" loading="lazy" alt="Make summer better, not hotter. Boats on an orange sea at sunset"></button>
+    <a class="go" href="collection/">See the collection</a>
   </div>
 </section>
 </main>
-
-<dialog id="view" closedby="any" aria-label="Archive image">
-  <img id="big" width="1440" height="1800" alt="">
-  <div><output id="n"></output><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button><button type="button" id="shut">Close</button></div>
-</dialog>
-
-<style>
-.foot{position:relative;margin-top:4px;background:#0d0903;color:var(--white)}
-.foot picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
-.foot::before{content:"";position:absolute;z-index:1;inset:0;background:#0006}
-.foot div{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 48px;padding:clamp(56px,7vw,104px) var(--pad)}
-.foot div>img{width:clamp(230px,24vw,340px);height:auto}
-.foot p{display:flex;flex-wrap:wrap;gap:4px 28px;font-weight:500}
-.foot p a{display:flex;align-items:center;min-height:44px;text-decoration:none}
-.foot p a:hover{text-decoration:underline}
-</style>
 <footer class="foot">
   <picture><source media="(max-width:600px)" srcset="img/gold-960.webp"><img src="img/gold-1800.webp" width="1800" height="1300" loading="lazy" alt=""></picture>
   <div>
@@ -233,36 +58,6 @@ dialog :focus-visible{outline-offset:-3px}
     <p><a href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener">LINE</a><a href="https://instagram.com/summeraware" target="_blank" rel="noopener">Instagram</a><a href="https://fb.com/summeraware" target="_blank" rel="noopener">Facebook</a><a href="mailto:summeraware.originals@gmail.com">E-mail</a></p>
   </div>
 </footer>
-
-<script>
-{
-const $=id=>document.getElementById(id);
-const bar=$('bar'),links=[...bar.querySelectorAll('nav a')];
-const heroSeen=new IntersectionObserver(([e])=>bar.classList.toggle('on',!e.isIntersecting),{rootMargin:'-64px 0px 0px 0px'});
-heroSeen.observe($('top'));
-if(CSS.supports('scroll-target-group: auto')){
-  const sync=()=>{const c=document.querySelector('nav a:target-current');links.forEach(a=>a.setAttribute('aria-current',a===c?'true':'false'))};
-  sync();document.addEventListener('scrollend',sync);
-}else{
-  const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const h=a.hash==='#'+e.target.id;a.classList.toggle('here',h);a.setAttribute('aria-current',h?'true':'false')})}),{rootMargin:'-50% 0px -50% 0px'});
-  document.querySelectorAll('main section').forEach(s=>spy.observe(s));
-}
-const tiles=[...$('tiles').children],view=$('view');let at=0;
-const show=i=>{at=(i+tiles.length)%tiles.length;const t=tiles[at].firstElementChild;$('big').src=`img/archive-${at+1}.webp`;$('big').alt=t.alt;$('n').textContent=`${at+1} / ${tiles.length}`};
-tiles.forEach((t,i)=>t.addEventListener('click',()=>{show(i);view.showModal()}));
-$('prev').addEventListener('click',()=>show(at-1));
-$('next').addEventListener('click',()=>show(at+1));
-$('shut').addEventListener('click',()=>view.close());
-view.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
-view.addEventListener('close',()=>tiles[at].focus({preventScroll:true}));
-if(!('closedBy' in HTMLDialogElement.prototype))view.addEventListener('click',e=>{
-  if(e.target!==view)return;const r=view.getBoundingClientRect();
-  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)view.close();
-});
-$('copy').addEventListener('click',async e=>{const b=e.currentTarget;
-  try{await navigator.clipboard.writeText('summeraware.originals@gmail.com');b.textContent='Copied';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1800)}
-  catch{const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r)}});
-}
-</script>
+<script>{const p={'#collection':'collection/','#contact':'contact/','#archive':'archive/'}[location.hash];if(p)location.replace(p)}</script>
 </body>
 </html>
