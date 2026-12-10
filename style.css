@@ -63,7 +63,7 @@ main{flex:1 0 auto}
 .con{max-width:1100px;margin:0 auto;padding:clamp(36px,3.2vw,48px) max(5vw,20px) clamp(48px,5vw,72px)}
 .con header{text-align:center;margin-bottom:clamp(24px,2.4vw,34px)}
 .con header p{margin-top:10px;color:var(--soft)}
-.social{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px;align-items:center}
+.social{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:24px;align-items:center}
 .qr{display:block;text-align:center;text-decoration:none}
 .qr img{width:min(240px,62vw);height:auto;margin:0 auto 12px}
 .qr b{display:block;font-size:20px;font-weight:500}
@@ -72,13 +72,13 @@ main{flex:1 0 auto}
 .chan{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .chan li{display:grid;grid-template-columns:100px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:14px 16px;background:var(--card);border-radius:6px}
 .chan span{font-size:16px;font-weight:400;color:var(--soft)}
-.chan a{display:flex;align-items:center;min-height:44px;font-size:19px;font-weight:500;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.chan a{display:flex;align-items:center;min-height:44px;font-size:19px;font-weight:400;text-decoration-thickness:1px;white-space:nowrap}
 .chan a:hover{color:#B34F2A;text-decoration-thickness:2px}
 .chan button{min-height:44px;min-width:76px;padding:0 14px;border:1px solid var(--ink);border-radius:4px;background:var(--sand);color:var(--ink);font:500 16px Excon,Arial,sans-serif;cursor:pointer}
 .chan button:hover{background:var(--ink);color:var(--white)}
 .chan button.ok{background:var(--ink);color:var(--white)}
 @media(max-width:760px){.social{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.chan li{grid-template-columns:minmax(0,1fr) auto}.chan a{grid-column:1/-1;grid-row:2;font-size:18px}.chan button{grid-row:1;grid-column:2}}
+@media(max-width:600px){.chan li{grid-template-columns:minmax(0,1fr) auto}.chan a{grid-column:1/-1;grid-row:2;font-size:min(18px,4.6vw)}.chan button{grid-row:1;grid-column:2}}
 
 .arc{padding-top:clamp(40px,5vw,72px);}
 .arc h1{padding:0 var(--pad) clamp(24px,3vw,48px)}
