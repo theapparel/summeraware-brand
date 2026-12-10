@@ -77,7 +77,7 @@ main{flex:1 0 auto}
 .chan button{min-height:44px;min-width:76px;padding:0 14px;border:1px solid var(--ink);border-radius:4px;background:var(--sand);color:var(--ink);font:500 16px Excon,Arial,sans-serif;cursor:pointer}
 .chan button:hover{background:var(--ink);color:var(--white)}
 .chan button.ok{background:var(--ink);color:var(--white)}
-@media(max-width:760px){.social{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){.social{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.chan li{grid-template-columns:minmax(0,1fr) auto}.chan a{grid-column:1/-1;grid-row:2;font-size:min(18px,4.6vw)}.chan button{grid-row:1;grid-column:2}}
 
 .arc{padding-top:clamp(40px,5vw,72px);}
