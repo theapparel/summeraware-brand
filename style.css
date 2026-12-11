@@ -2,17 +2,17 @@
    IDEA the brand book on white-sand paper, with the brand's own artworks opened out to full width
    PICTURE the photographs themselves, edge to edge
    COLOUR White Sand ground, Deep Ocean text, Sun Baked headlines
-   TYPE Excon (English, Light body, Fontshare) + Proxima Nova Thai (Thai, Regular, Adobe Fonts kit rpe8eva)
+   TYPE Asul (English, Google Fonts) + Proxima Nova Thai (Thai, Regular, Adobe Fonts kit rpe8eva)
    LAYOUT full-bleed photo bands alternating with sand; phone stacks title, picture, text */
 :root{color-scheme:light;--sand:#F7F6F0;--sun:#F15E1F;--ink:#1B4A65;--soft:#4F7188;--rule:#DCD8CC;--card:#EFEDE4;--white:#fff;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--pad:max(5vw,20px)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--sand);color:var(--ink);font:300 18px/1.65 Excon,proxima-nova-thai,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--sand);color:var(--ink);font:400 18px/1.65 Asul,proxima-nova-thai,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}
 h1,h2,p{margin:0}
-h1{font-weight:500;line-height:1.12;text-wrap:balance}
-h2{font-weight:500;line-height:1.12}
+h1{font-weight:700;line-height:1.12;text-wrap:balance}
+h2{font-weight:700;line-height:1.12}
 h1,h2{font-size:clamp(34px,4.4vw,52px);color:var(--sun)}
-strong{display:block;font-weight:500;text-wrap:balance}
+strong{display:block;font-weight:700;text-wrap:balance}
 a{color:inherit;text-underline-offset:.25em}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .cta{display:inline-flex;align-items:center;min-height:56px;padding:12px 28px;background:var(--sun);color:var(--white);border-radius:4px;font-size:19px;font-weight:700;line-height:1.25;text-decoration:none;transition:background .2s,color .2s}
@@ -20,7 +20,7 @@ a{color:inherit;text-underline-offset:.25em}
 main{flex:1 0 auto}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-[lang=th]{font-weight:400}
+[lang=th]{font-family:proxima-nova-thai,sans-serif;font-weight:400}
 .bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:6px var(--pad);background:var(--sand);border-bottom:1px solid var(--rule)}
 .bar .home{display:flex;align-items:center;min-height:44px;flex:none}
 .bar .home img{height:32px;width:auto}
@@ -35,14 +35,14 @@ main{flex:1 0 auto}
 .hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0006,#0000 18%,#0000 40%,#0005 70%,#0003)}
 .hero div{position:absolute;z-index:1;inset:auto var(--pad);top:50%;translate:0 -18%;display:grid;justify-items:center;text-align:center}
-.hero h1{color:var(--white);font-size:clamp(32px,5vw,76px);font-weight:500;line-height:1.14}
+.hero h1{color:var(--white);font-size:clamp(32px,5vw,76px);font-weight:700;line-height:1.14}
 @media(max-width:600px){.hero div{top:40%;translate:none}.hero h1{font-size:6.4vw;white-space:nowrap}.foot p{gap:4px 20px}}
 
 .who{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
 .who>img{width:100%;height:100%;object-fit:cover;object-position:40% 40%}
 .who>div{padding:clamp(56px,8vw,128px) var(--pad) clamp(56px,8vw,128px) clamp(28px,6vw,104px);display:grid;gap:1.5em;align-content:center}
 .who h2{margin-bottom:.35em}
-.who .go{justify-self:start;display:inline-flex;align-items:center;min-height:52px;padding:10px 24px;border:1px solid var(--ink);border-radius:4px;font-weight:500;text-decoration:none}
+.who .go{justify-self:start;display:inline-flex;align-items:center;min-height:52px;padding:10px 24px;border:1px solid var(--ink);border-radius:4px;font-weight:700;text-decoration:none}
 .who .go:hover{background:var(--ink);color:var(--white)}
 .who p{max-width:34em;font-size:clamp(17px,1.35vw,20px)}
 .who strong{font-size:clamp(19px,1.7vw,24px);line-height:1.3}
@@ -66,7 +66,7 @@ main{flex:1 0 auto}
 .social{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:24px;align-items:center}
 .qr{display:block;text-align:center;text-decoration:none}
 .qr img{width:min(240px,62vw);height:auto;margin:0 auto 12px}
-.qr b{display:block;font-size:20px;font-weight:500}
+.qr b{display:block;font-size:20px;font-weight:700}
 .qr small{font-size:16px;color:var(--soft)}
 .qr:hover b{color:#B34F2A;text-decoration:underline}
 .chan{list-style:none;margin:0;padding:0;display:grid;gap:10px}
@@ -74,7 +74,7 @@ main{flex:1 0 auto}
 .chan span{font-size:16px;font-weight:400;color:var(--soft)}
 .chan a{display:flex;align-items:center;min-height:44px;font-size:19px;font-weight:400;text-decoration-thickness:1px;white-space:nowrap}
 .chan a:hover{color:#B34F2A;text-decoration-thickness:2px}
-.chan button{min-height:44px;min-width:76px;padding:0 14px;border:1px solid var(--ink);border-radius:4px;background:var(--sand);color:var(--ink);font:500 16px Excon,Arial,sans-serif;cursor:pointer}
+.chan button{min-height:44px;min-width:76px;padding:0 14px;border:1px solid var(--ink);border-radius:4px;background:var(--sand);color:var(--ink);font:700 16px Asul,Arial,sans-serif;cursor:pointer}
 .chan button:hover{background:var(--ink);color:var(--white)}
 .chan button.ok{background:var(--ink);color:var(--white)}
 @media(max-width:980px){.social{grid-template-columns:minmax(0,1fr)}}
@@ -92,8 +92,8 @@ dialog{width:min(94vw,calc((100dvh - 110px)*.8));max-width:none;max-height:none;
 dialog::backdrop{background:#000d}
 dialog img{width:100%;height:auto;aspect-ratio:4/5}
 dialog div{display:grid;grid-template-columns:1fr auto auto 1fr;align-items:center;gap:8px;height:60px;padding:0 8px}
-dialog output{font:500 15px var(--mono);font-variant-numeric:tabular-nums;padding-left:8px}
-dialog button{min-height:44px;padding:0 16px;border:0;background:none;color:var(--white);font:500 16px Excon,Arial,sans-serif;cursor:pointer}
+dialog output{font:700 15px var(--mono);font-variant-numeric:tabular-nums;padding-left:8px}
+dialog button{min-height:44px;padding:0 16px;border:0;background:none;color:var(--white);font:700 16px Asul,Arial,sans-serif;cursor:pointer}
 dialog button:hover{text-decoration:underline;text-underline-offset:.3em}
 dialog button:last-child{justify-self:end}
 dialog :focus-visible{outline-offset:-3px}
@@ -103,6 +103,6 @@ dialog :focus-visible{outline-offset:-3px}
 .foot::before{content:"";position:absolute;z-index:1;inset:0;background:#0006}
 .foot div{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 48px;padding:clamp(28px,3vw,44px) var(--pad)}
 .foot small{font-size:16px}
-.foot p{display:flex;flex-wrap:wrap;gap:4px 28px;font-weight:500}
+.foot p{display:flex;flex-wrap:wrap;gap:4px 28px;font-weight:700}
 .foot p a{display:flex;align-items:center;min-height:44px;text-decoration:none}
 .foot p a:hover{text-decoration:underline}
