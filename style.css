@@ -2,11 +2,11 @@
    IDEA the brand book on white-sand paper, with the brand's own artworks opened out to full width
    PICTURE the photographs themselves, edge to edge
    COLOUR White Sand ground, Deep Ocean text, Sun Baked headlines
-   TYPE Excon (English, Light body) + Proxima Nova Thai (Thai, Regular); Noto Sans Thai stands in until a Proxima Nova Thai web licence is added
+   TYPE Excon (English, Light body, Fontshare) + Proxima Nova Thai (Thai, Regular, Adobe Fonts kit rpe8eva)
    LAYOUT full-bleed photo bands alternating with sand; phone stacks title, picture, text */
 :root{color-scheme:light;--sand:#F7F6F0;--sun:#F15E1F;--ink:#1B4A65;--soft:#4F7188;--rule:#DCD8CC;--card:#EFEDE4;--white:#fff;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--pad:max(5vw,20px)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--sand);color:var(--ink);font:300 18px/1.65 Excon,"Proxima Nova Thai","Noto Sans Thai","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--sand);color:var(--ink);font:300 18px/1.65 Excon,proxima-nova-thai,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}
 h1,h2,p{margin:0}
 h1{font-weight:500;line-height:1.12;text-wrap:balance}
