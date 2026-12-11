@@ -60,7 +60,7 @@
       <p class="tag">Pre-order</p>
       <h3>COLDWAVE SHIRT</h3>
       <p class="meta"><span class="code">SM261201</span><span class="price">THB 2,490</span></p>
-      <p class="pcol">3 colours · 5 print texts</p>
+      <p class="pcol">4 colours · 5 print texts</p>
       <a class="order alt" href="#custom" data-goatcounter-click="customise-SM261201">Customise and pre-order</a>
     </article>
     <article class="item" data-code="SM261202" data-item="Coldtitude Nuragi">
@@ -88,7 +88,7 @@
       <h2>Make your Coldwave Shirt</h2>
       <p class="meta"><span class="code">SM261201</span><span class="price">THB 2,490</span></p>
       <p class="pcol">1. Colour: <b id="cwName">Mineral White</b></p>
-      <div class="dots" id="cwDots" role="group" aria-label="Coldwave Shirt colours"><button type="button" class="dot" style="--c:#EFEDEE" data-c="mineral-white" aria-pressed="true" aria-label="Mineral White"></button><button type="button" class="dot" style="--c:#24284D" data-c="navy-blue" aria-pressed="false" aria-label="Navy Blue"></button><button type="button" class="dot" style="--c:#20252F" data-c="carbon-black" aria-pressed="false" aria-label="Carbon Black"></button></div>
+      <div class="dots" id="cwDots" role="group" aria-label="Coldwave Shirt colours"><button type="button" class="dot" style="--c:#EFEDEE" data-c="mineral-white" aria-pressed="true" aria-label="Mineral White"></button><button type="button" class="dot" style="--c:#24284D" data-c="navy-blue" aria-pressed="false" aria-label="Navy Blue"></button><button type="button" class="dot" style="--c:#20252F" data-c="carbon-black" aria-pressed="false" aria-label="Carbon Black"></button><button type="button" class="dot" style="--c:#3A537E" data-c="indigo-blue" aria-pressed="false" aria-label="Indigo Blue"></button></div>
       <fieldset class="txt" id="cwTxt"><legend>2. Print text</legend><label class="opt"><input type="radio" name="cw-text" value="0" checked><span><b>+0.1°C</b> NOT JUST THE DEGREE</span></label><label class="opt"><input type="radio" name="cw-text" value="1"><span><b>+0.1°C</b> SUMMER IS CHANGING ARE WE?</span></label><label class="opt"><input type="radio" name="cw-text" value="2"><span><b>+0.1°C</b> MAKE SUMMER BETTER, NOT HOTTER.</span></label><label class="opt"><input type="radio" name="cw-text" value="3"><span><b>+0.1°C</b> ANOTHER DEGREE. A DIFFERENT OCEAN.</span></label><label class="opt"><input type="radio" name="cw-text" value="4"><span><b>+0.1°C</b> The WORLD CHANGES quietly</span></label></fieldset>
       <p class="pcol">3. Save the image and send it to us on LINE to pre-order.</p>
       <div class="acts">
@@ -122,9 +122,9 @@ document.querySelectorAll('.item').forEach(card=>{
   });
 });
 
-const CW={C:[["mineral-white", "Mineral White"], ["navy-blue", "Navy Blue"], ["carbon-black", "Carbon Black"]],T:[["NOT JUST THE DEGREE"], ["SUMMER IS CHANGING", "ARE WE?"], ["MAKE SUMMER", "BETTER,", "NOT HOTTER."], ["ANOTHER DEGREE.", "A DIFFERENT OCEAN."], ["The WORLD", "CHANGES quietly"]],
+const CW={C:[["mineral-white", "Mineral White"], ["navy-blue", "Navy Blue"], ["carbon-black", "Carbon Black"], ["indigo-blue", "Indigo Blue"]],T:[["NOT JUST THE DEGREE"], ["SUMMER IS CHANGING", "ARE WE?"], ["MAKE SUMMER", "BETTER,", "NOT HOTTER."], ["ANOTHER DEGREE.", "A DIFFERENT OCEAN."], ["The WORLD", "CHANGES quietly"]],
  box:{'mineral-white':[146,127,188,139],'navy-blue':[148,117,189,131],'carbon-black':[150,120,189,133],'indigo-blue':[148,120,189,133]},
- ink:{'mineral-white':'#EC5B2E','navy-blue':'#F4F4F2','carbon-black':'#1E2A44','indigo-blue':'#F4F4F2'}};
+ ink:{'mineral-white':'#EC5B2E','navy-blue':'#F4F4F2','carbon-black':'#3A4A6E','indigo-blue':'#F4F4F2'}};
 const cv=document.getElementById('cv'),cx=cv.getContext('2d');let cwC='mineral-white',cwT=0;const imgs={};
 const load=src=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
 const name=k=>CW.C.find(c=>c[0]===k)[1];
