@@ -16,10 +16,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../img/icon.png"><link rel="apple-touch-icon" href="../img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Asul:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Asul:wght@400;700&amp;family=Poppins:wght@700&amp;display=swap">
 <link rel="preconnect" href="https://use.typekit.net" crossorigin>
 <link rel="stylesheet" href="https://use.typekit.net/rpe8eva.css">
-<link rel="stylesheet" href="../style.css?v=7">
+<link rel="stylesheet" href="../style.css?v=8">
 </head>
 <body>
 <header class="bar">
@@ -52,7 +52,7 @@
 <section class="shop" id="pieces">
   <div class="head">
     <h2>The pieces</h2>
-    <p>Pick a colour, and a print text for the Coldwave Shirt, then tap the button. We copy your choice so you can paste it straight into LINE.</p>
+    <p>Pick a colour, then tap Order on LINE. The Coldwave Shirt is made to order, with your choice of print.</p>
   </div>
   <div class="items">
     <article class="item" data-code="SM261201" data-item="Coldwave Shirt">
@@ -60,9 +60,8 @@
       <p class="tag">Pre-order</p>
       <h3>COLDWAVE SHIRT</h3>
       <p class="meta"><span class="code">SM261201</span><span class="price">THB 2,490</span></p>
-      <p class="pcol">Colour: <b>Mineral White</b></p><div class="dots" role="group" aria-label="Coldwave Shirt colours"><button type="button" class="dot" style="--c:#EFEDEE" data-img="../img/products/shirt-mineral-white.webp" data-name="Mineral White" aria-pressed="true" aria-label="Mineral White"></button><button type="button" class="dot" style="--c:#24284D" data-img="../img/products/shirt-navy-blue.webp" data-name="Navy Blue" aria-pressed="false" aria-label="Navy Blue"></button><button type="button" class="dot" style="--c:#20252F" data-img="../img/products/shirt-carbon-black.webp" data-name="Carbon Black" aria-pressed="false" aria-label="Carbon Black"></button><button type="button" class="dot" style="--c:#3A537E" data-img="../img/products/shirt-indigo-blue.webp" data-name="Indigo Blue" aria-pressed="false" aria-label="Indigo Blue"></button></div>
-      <fieldset class="txt"><legend>Print text</legend><label class="opt"><input type="radio" name="txt-SM261201" value="NOT JUST THE DEGREE" checked><span><b>+0.1°C</b> NOT JUST THE DEGREE</span></label><label class="opt"><input type="radio" name="txt-SM261201" value="SUMMER IS CHANGING ARE WE?"><span><b>+0.1°C</b> SUMMER IS CHANGING ARE WE?</span></label><label class="opt"><input type="radio" name="txt-SM261201" value="MAKE SUMMER BETTER, NOT HOTTER."><span><b>+0.1°C</b> MAKE SUMMER BETTER, NOT HOTTER.</span></label><label class="opt"><input type="radio" name="txt-SM261201" value="ANOTHER DEGREE. A DIFFERENT OCEAN."><span><b>+0.1°C</b> ANOTHER DEGREE. A DIFFERENT OCEAN.</span></label><label class="opt"><input type="radio" name="txt-SM261201" value="The WORLD CHANGES quietly"><span><b>+0.1°C</b> The WORLD CHANGES quietly</span></label></fieldset>
-      <a class="order" href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener" data-goatcounter-click="order-SM261201" data-goatcounter-title="Pre-order Coldwave Shirt">Pre-order on LINE</a>
+      <p class="pcol">4 colours · 5 print texts</p>
+      <a class="order alt" href="#custom" data-goatcounter-click="customise-SM261201">Customise and pre-order</a>
     </article>
     <article class="item" data-code="SM261202" data-item="Coldtitude Nuragi">
       <div class="ph"><img src="../img/products/nuragi-mineral-white.webp" width="252" height="278" loading="lazy" alt="Coldtitude Nuragi in Mineral White"></div>
@@ -80,6 +79,24 @@
     </article>
   </div>
   <p class="toast" id="toast" role="status" aria-live="polite"></p>
+</section>
+<section class="custom" id="custom">
+  <div class="cwrap">
+    <div class="pv"><canvas id="cv" width="1080" height="1350" role="img" aria-label="Preview of your Coldwave Shirt order"></canvas><p class="pvnote">Preview. The real print is small, on the back above the yoke.</p></div>
+    <div class="ctl">
+      <p class="tag">Pre-order</p>
+      <h2>Make your Coldwave Shirt</h2>
+      <p class="meta"><span class="code">SM261201</span><span class="price">THB 2,490</span></p>
+      <p class="pcol">1. Colour: <b id="cwName">Mineral White</b></p>
+      <div class="dots" id="cwDots" role="group" aria-label="Coldwave Shirt colours"><button type="button" class="dot" style="--c:#EFEDEE" data-c="mineral-white" aria-pressed="true" aria-label="Mineral White"></button><button type="button" class="dot" style="--c:#24284D" data-c="navy-blue" aria-pressed="false" aria-label="Navy Blue"></button><button type="button" class="dot" style="--c:#20252F" data-c="carbon-black" aria-pressed="false" aria-label="Carbon Black"></button><button type="button" class="dot" style="--c:#3A537E" data-c="indigo-blue" aria-pressed="false" aria-label="Indigo Blue"></button></div>
+      <fieldset class="txt" id="cwTxt"><legend>2. Print text</legend><label class="opt"><input type="radio" name="cw-text" value="0" checked><span><b>+0.1°C</b> NOT JUST THE DEGREE</span></label><label class="opt"><input type="radio" name="cw-text" value="1"><span><b>+0.1°C</b> SUMMER IS CHANGING ARE WE?</span></label><label class="opt"><input type="radio" name="cw-text" value="2"><span><b>+0.1°C</b> MAKE SUMMER BETTER, NOT HOTTER.</span></label><label class="opt"><input type="radio" name="cw-text" value="3"><span><b>+0.1°C</b> ANOTHER DEGREE. A DIFFERENT OCEAN.</span></label><label class="opt"><input type="radio" name="cw-text" value="4"><span><b>+0.1°C</b> The WORLD CHANGES quietly</span></label></fieldset>
+      <p class="pcol">3. Save the image and send it to us on LINE to pre-order.</p>
+      <div class="acts">
+        <button type="button" class="order" id="cwSave" data-goatcounter-click="save-image-SM261201" data-goatcounter-title="Saved Coldwave order image">Save image</button>
+        <a class="order alt" id="cwLine" href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener" data-goatcounter-click="preorder-SM261201" data-goatcounter-title="Pre-order Coldwave Shirt">Pre-order on LINE</a>
+      </div>
+    </div>
+  </div>
 </section>
 </main>
 <footer class="foot">
@@ -104,6 +121,51 @@ document.querySelectorAll('.item').forEach(card=>{
     try{navigator.clipboard.writeText(text).then(()=>say('Copied. Paste it in LINE: '+text),()=>{})}catch(e){}
   });
 });
+
+const CW={C:[["mineral-white", "Mineral White"], ["navy-blue", "Navy Blue"], ["carbon-black", "Carbon Black"], ["indigo-blue", "Indigo Blue"]],T:[["NOT JUST THE DEGREE"], ["SUMMER IS CHANGING", "ARE WE?"], ["MAKE SUMMER", "BETTER,", "NOT HOTTER."], ["ANOTHER DEGREE.", "A DIFFERENT OCEAN."], ["The WORLD", "CHANGES quietly"]],
+ box:{'mineral-white':[146,127,188,139],'navy-blue':[148,117,189,131],'carbon-black':[150,120,189,133],'indigo-blue':[148,120,189,133]},
+ ink:{'mineral-white':'#EC5B2E','navy-blue':'#F4F4F2','carbon-black':'#1E2A44','indigo-blue':'#F4F4F2'}};
+const cv=document.getElementById('cv'),cx=cv.getContext('2d');let cwC='mineral-white',cwT=0;const imgs={};
+const load=src=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
+const name=k=>CW.C.find(c=>c[0]===k)[1];
+const draw=()=>{
+  const W=1080,H=1350,ink='#1B4A65',soft='#4F7188',sun='#F15E1F';
+  cx.fillStyle='#F7F6F0';cx.fillRect(0,0,W,H);
+  if(imgs.logo)cx.drawImage(imgs.logo,48,52,300,300*imgs.logo.height/imgs.logo.width);
+  cx.fillStyle=ink;cx.beginPath();cx.roundRect(W-48-170,46,170,50,25);cx.fill();cx.fillStyle='#fff';cx.font='700 26px Asul';cx.textAlign='center';cx.fillText('Pre-order',W-48-85,80);cx.textAlign='left';
+  cx.fillStyle='#EFEDE4';cx.beginPath();cx.roundRect(48,130,560,640,10);cx.fill();
+  const im=imgs[cwC];
+  if(im){const s=Math.min(500/im.width,600/im.height),w=im.width*s,h=im.height*s,x=48+(560-w)/2,y=130+(640-h)/2;
+    cx.imageSmoothingQuality='high';cx.drawImage(im,x,y,w,h);
+    const [bx0,by0,bx1]=CW.box[cwC],bw=(bx1-bx0)*s,lines=CW.T[cwT];
+    cx.font='700 40px Poppins';let sz=Math.min(...lines.map(l=>40*bw/cx.measureText(l).width));sz=Math.min(sz,bw*.16);
+    cx.fillStyle=CW.ink[cwC];cx.textBaseline='top';let yy=y+by0*s;
+    cx.font='700 '+(sz*2.3)+'px Poppins';cx.fillText('+0.1°c',x+bx0*s,yy);yy+=sz*2.3;
+    cx.font='700 '+sz+'px Poppins';lines.forEach(l=>{cx.fillText(l,x+bx0*s,yy);yy+=sz*1.15});cx.textBaseline='alphabetic'}
+  cx.fillStyle='#fff';cx.fillRect(636,130,396,640);cx.strokeStyle='#DCD8CC';cx.lineWidth=2;cx.strokeRect(637,131,394,638);
+  cx.fillStyle=soft;cx.font='400 26px Asul';cx.fillText('Your print',664,178);
+  const lines=CW.T[cwT];const ls=Math.min(...lines.map(l=>{cx.font='700 40px Poppins';return Math.min(40,40*340/cx.measureText(l).width)}));
+  cx.fillStyle='#231F20';let yb=740-(lines.length-1)*ls*1.18;
+  cx.font='700 92px Poppins';cx.fillText('+0.1°c',662,yb-ls*1.25);
+  cx.font='700 '+ls+'px Poppins';lines.forEach((l,i)=>cx.fillText(l,664,yb+i*ls*1.18));
+  cx.fillStyle=ink;cx.font='700 54px Asul';cx.fillText('COLDWAVE SHIRT',48,860);
+  cx.fillStyle=soft;cx.font='400 28px Asul';cx.fillText('SM261201  ·  Made to order',48,904);
+  const rows=[['Colour',name(cwC)],['Print text','+0.1°C '+lines.join(' ')],['Price','THB 2,490']];
+  rows.forEach(([k,v],i)=>{const y=990+i*76;cx.strokeStyle='#DCD8CC';cx.lineWidth=2;cx.beginPath();cx.moveTo(48,y-48);cx.lineTo(W-48,y-48);cx.stroke();
+    cx.fillStyle=soft;cx.font='400 28px Asul';cx.fillText(k,48,y);cx.fillStyle=ink;cx.font='700 34px Asul';cx.font='700 '+Math.min(34,34*(W-48-270)/(cx.measureText(v).width||1))+'px Asul';cx.fillText(v,270,y)});
+  cx.fillStyle=sun;cx.fillRect(0,1230,W,120);cx.fillStyle='#fff';cx.font='700 36px Asul';cx.textAlign='center';cx.fillText('Pre-order on LINE  ·  lin.ee/OBU2BWb',W/2,1302);cx.textAlign='left';
+  cv.setAttribute('aria-label','Coldwave Shirt in '+name(cwC)+' with print +0.1°C '+lines.join(' '));
+};
+document.querySelectorAll('#cwDots .dot').forEach(d=>d.addEventListener('click',()=>{document.querySelectorAll('#cwDots .dot').forEach(x=>x.setAttribute('aria-pressed',x===d?'true':'false'));cwC=d.dataset.c;document.getElementById('cwName').textContent=name(cwC);draw()}));
+document.querySelectorAll('#cwTxt input').forEach(r=>r.addEventListener('change',()=>{cwT=+r.value;draw()}));
+const cwText=()=>'SM261201 Coldwave Shirt '+name(cwC)+', print text: +0.1°C '+CW.T[cwT].join(' ')+' (pre-order)';
+document.getElementById('cwLine').addEventListener('click',()=>{try{navigator.clipboard.writeText(cwText()).then(()=>say('Copied. Paste it in LINE: '+cwText()),()=>{})}catch(e){}});
+document.getElementById('cwSave').addEventListener('click',()=>{
+  cv.toBlob(async b=>{if(!b)return;const fn='SUMMERaware-Coldwave-'+cwC+'-text'+(cwT+1)+'.png',f=new File([b],fn,{type:'image/png'});
+    if(matchMedia('(pointer:coarse)').matches&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:'SUMMERaware Coldwave Shirt'});return}catch(e){if(e.name==='AbortError')return}}
+    const u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=fn;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);say('Image saved. Send it to us on LINE to pre-order.')},'image/png')});
+Promise.all([document.fonts.load('700 40px Poppins'),document.fonts.load('700 40px Asul'),document.fonts.load('400 40px Asul')].map(p=>p.catch(()=>{}))).then(async()=>{
+  draw();const ps=CW.C.map(c=>load('../img/products/shirt-'+c[0]+'-blank.webp').then(i=>imgs[c[0]]=i));ps.push(load('../img/logo-nav.png').then(i=>imgs.logo=i));await Promise.all(ps);draw()});
 }
 </script>
 </body>
