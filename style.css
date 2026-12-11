@@ -151,3 +151,5 @@ dialog :focus-visible{outline-offset:-3px}
 .acts .order{border:0;font:700 17px Asul,Arial,sans-serif;cursor:pointer}
 @media(max-width:860px){.cwrap{grid-template-columns:minmax(0,1fr)}.pv{position:static}}
 @media(max-width:420px){.acts{grid-template-columns:minmax(0,1fr)}}
+.stk{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:999px;background:var(--white);border:1px solid var(--rule);color:var(--ink);font-size:14px;white-space:nowrap}
+.stk.low{border-color:var(--sun);color:#B34F2A}
