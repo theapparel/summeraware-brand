@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Asul:wght@400;700&amp;display=swap">
 <link rel="preconnect" href="https://use.typekit.net" crossorigin>
 <link rel="stylesheet" href="https://use.typekit.net/rpe8eva.css">
-<link rel="stylesheet" href="../style.css?v=6">
+<link rel="stylesheet" href="../style.css?v=7">
 </head>
 <body>
 <header class="bar">
@@ -52,15 +52,17 @@
 <section class="shop" id="pieces">
   <div class="head">
     <h2>The pieces</h2>
-    <p>Pick a colour, then tap Order on LINE. We copy the code and colour for you, so you can paste it straight into the chat.</p>
+    <p>Pick a colour, and a print text for the Coldwave Shirt, then tap the button. We copy your choice so you can paste it straight into LINE.</p>
   </div>
   <div class="items">
     <article class="item" data-code="SM261201" data-item="Coldwave Shirt">
       <div class="ph"><img src="../img/products/shirt-mineral-white.webp" width="252" height="278" loading="lazy" alt="Coldwave Shirt in Mineral White"></div>
+      <p class="tag">Pre-order</p>
       <h3>COLDWAVE SHIRT</h3>
       <p class="meta"><span class="code">SM261201</span><span class="price">THB 2,490</span></p>
       <p class="pcol">Colour: <b>Mineral White</b></p><div class="dots" role="group" aria-label="Coldwave Shirt colours"><button type="button" class="dot" style="--c:#EFEDEE" data-img="../img/products/shirt-mineral-white.webp" data-name="Mineral White" aria-pressed="true" aria-label="Mineral White"></button><button type="button" class="dot" style="--c:#24284D" data-img="../img/products/shirt-navy-blue.webp" data-name="Navy Blue" aria-pressed="false" aria-label="Navy Blue"></button><button type="button" class="dot" style="--c:#20252F" data-img="../img/products/shirt-carbon-black.webp" data-name="Carbon Black" aria-pressed="false" aria-label="Carbon Black"></button><button type="button" class="dot" style="--c:#3A537E" data-img="../img/products/shirt-indigo-blue.webp" data-name="Indigo Blue" aria-pressed="false" aria-label="Indigo Blue"></button></div>
-      <a class="order" href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener" data-goatcounter-click="order-SM261201" data-goatcounter-title="Order Coldwave Shirt">Order on LINE</a>
+      <fieldset class="txt"><legend>Print text</legend><label class="opt"><input type="radio" name="txt-SM261201" value="NOT JUST THE DEGREE" checked><span><b>+0.1°C</b> NOT JUST THE DEGREE</span></label><label class="opt"><input type="radio" name="txt-SM261201" value="SUMMER IS CHANGING ARE WE?"><span><b>+0.1°C</b> SUMMER IS CHANGING ARE WE?</span></label><label class="opt"><input type="radio" name="txt-SM261201" value="MAKE SUMMER BETTER, NOT HOTTER."><span><b>+0.1°C</b> MAKE SUMMER BETTER, NOT HOTTER.</span></label><label class="opt"><input type="radio" name="txt-SM261201" value="ANOTHER DEGREE. A DIFFERENT OCEAN."><span><b>+0.1°C</b> ANOTHER DEGREE. A DIFFERENT OCEAN.</span></label><label class="opt"><input type="radio" name="txt-SM261201" value="The WORLD CHANGES quietly"><span><b>+0.1°C</b> The WORLD CHANGES quietly</span></label></fieldset>
+      <a class="order" href="https://lin.ee/OBU2BWb" target="_blank" rel="noopener" data-goatcounter-click="order-SM261201" data-goatcounter-title="Pre-order Coldwave Shirt">Pre-order on LINE</a>
     </article>
     <article class="item" data-code="SM261202" data-item="Coldtitude Nuragi">
       <div class="ph"><img src="../img/products/nuragi-mineral-white.webp" width="252" height="278" loading="lazy" alt="Coldtitude Nuragi in Mineral White"></div>
@@ -98,8 +100,8 @@ document.querySelectorAll('.item').forEach(card=>{
     img.src=d.dataset.img;img.alt=card.dataset.item+' in '+d.dataset.name;label.textContent=d.dataset.name;
   }));
   card.querySelector('.order').addEventListener('click',()=>{
-    const colour=label?' '+label.textContent:'';const text=card.dataset.code+' '+card.dataset.item+colour;
-    try{navigator.clipboard.writeText(text).then(()=>say('Copied "'+text+'". Paste it in LINE.'),()=>{})}catch(e){}
+    const colour=label?' '+label.textContent:'';const pick=card.querySelector('.txt input:checked');const text=card.dataset.code+' '+card.dataset.item+colour+(pick?', print text: +0.1°C '+pick.value+' (pre-order)':'');
+    try{navigator.clipboard.writeText(text).then(()=>say('Copied. Paste it in LINE: '+text),()=>{})}catch(e){}
   });
 });
 }
