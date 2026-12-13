@@ -159,3 +159,7 @@ dialog :focus-visible{outline-offset:-3px}
 .sz input:checked+span{border-color:var(--sun);box-shadow:inset 0 0 0 1px var(--sun);color:#B34F2A}
 .sz input:focus-visible+span{outline:3px solid var(--sun);outline-offset:2px}
 .szs.need span{border-color:var(--sun)}
+.sz small{display:block;font-size:13px;font-weight:400;color:var(--soft);line-height:1.1}
+.sz span{line-height:1.15;padding:6px 14px}
+.item .szs{margin:2px 0 6px}
+.item .sz span{min-width:56px}
