@@ -167,5 +167,5 @@ dialog :focus-visible{outline-offset:-3px}
 .ptab{min-height:44px;padding:8px 18px;border:0;border-radius:999px;background:none;color:var(--ink);font:400 17px Asul,Arial,sans-serif;cursor:pointer}
 .ptab[aria-pressed=true]{background:var(--ink);color:var(--white);font-weight:700}
 .ptab:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.fab{margin-top:-4px}
+.fab{margin-top:-2px}
 .fab strong{display:inline;color:var(--ink);font-weight:700}
