@@ -121,10 +121,11 @@
 {
 const toast=document.getElementById('toast');let tt;
 const say=m=>{toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2600)};
+const sortDots=box=>{if(box)box.append(...[...box.querySelectorAll('.dot')].sort((a,b)=>a.classList.contains('off')-b.classList.contains('off')))};
 const fabOf=d=>d.dataset.fab||'LYONFlow';
 document.querySelectorAll('.item').forEach(card=>{
   const pills=card.querySelectorAll('.fb');
-  const markFab=f=>{pills.forEach(p=>p.setAttribute('aria-pressed',p.dataset.f===f?'true':'false'));card.querySelectorAll('.dot').forEach(d=>d.classList.toggle('off',pills.length>0&&fabOf(d)!==f))};
+  const markFab=f=>{pills.forEach(p=>p.setAttribute('aria-pressed',p.dataset.f===f?'true':'false'));card.querySelectorAll('.dot').forEach(d=>d.classList.toggle('off',pills.length>0&&fabOf(d)!==f));sortDots(card.querySelector('.dots'))};
   pills.forEach(p=>p.addEventListener('click',()=>{markFab(p.dataset.f);const cur=card.querySelector('.dot[aria-pressed=true]');if(!cur||fabOf(cur)!==p.dataset.f){const d=card.querySelector('.dot:not(.off)');if(d)d.click()}}));
   const img=card.querySelector('.ph img'),label=card.querySelector('.pcol b');
   card.querySelectorAll('.dot').forEach(d=>d.addEventListener('click',()=>{
@@ -188,7 +189,7 @@ const draw=()=>{
   cv.setAttribute('aria-label',P.name+' in '+name(cwC)+' '+CW.fabric(cwC)+(cwS?', size '+cwS:'')+' with embroidery +0.1°C '+lines.join(' '));
 };
 const setColour=c=>{if(!c||!CW.P[cwP].fab[c])return;cwC=c;document.querySelectorAll('#cwDots .dot').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===c?'true':'false'));$c('cwName').textContent=name(c);cwFabUI(CW.fabric(c))};
-const cwFabUI=f=>{document.querySelectorAll('#cwFabs .fb').forEach(p=>p.setAttribute('aria-pressed',p.dataset.f===f?'true':'false'));document.querySelectorAll('#cwDots .dot').forEach(d=>d.classList.toggle('off',CW.fabric(d.dataset.c)!==f))};
+const cwFabUI=f=>{document.querySelectorAll('#cwFabs .fb').forEach(p=>p.setAttribute('aria-pressed',p.dataset.f===f?'true':'false'));document.querySelectorAll('#cwDots .dot').forEach(d=>d.classList.toggle('off',CW.fabric(d.dataset.c)!==f));sortDots(document.getElementById('cwDots'))};
 document.querySelectorAll('#cwFabs .fb').forEach(p=>p.addEventListener('click',()=>{const f=p.dataset.f;if(CW.fabric(cwC)!==f){const d=[...document.querySelectorAll('#cwDots .dot')].find(x=>CW.fabric(x.dataset.c)===f);if(d)setColour(d.dataset.c)}else cwFabUI(f);draw()}));
 const setPiece=p=>{cwP=p;const P=CW.P[p];document.querySelectorAll('.ptab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p?'true':'false'));
   $c('cwCode').textContent=P.code;$c('cwPrice').textContent='THB '+P.price;$c('cwNote').textContent=P.note;
